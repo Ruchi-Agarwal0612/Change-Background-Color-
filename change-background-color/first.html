@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Background Color Changer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./first.css" />
+</head>
+<body>
+  <main class="card">
+    <div class="badge">DOM Event Delegation</div>
+    <h1>Change Background Color</h1>
+    <p class="subtitle">Click a swatch below or enter any custom hex/CSS color</p>
+
+    <div id="root" class="swatches">
+      <button id="red" type="button" data-color="#ef4444" aria-label="Red">Red</button>
+      <button id="blue" type="button" data-color="#3b82f6" aria-label="Blue">Blue</button>
+      <button id="orange" type="button" data-color="#f97316" aria-label="Orange">Orange</button>
+      <button id="green" type="button" data-color="#10b981" aria-label="Green">Green</button>
+      <button id="purple" type="button" data-color="#8b5cf6" aria-label="Purple">Purple</button>
+    </div>
+
+    <div class="controls">
+      <div class="color-picker-group">
+        <input type="color" id="custom-color" value="#111827" title="Pick custom color" />
+        <button id="random-btn" type="button" class="action-btn">Random Color</button>
+        <button id="reset-btn" type="button" class="action-btn secondary">Reset</button>
+      </div>
+      <div class="status-pill">
+        Active Color: <code id="color-code">#111827</code>
+      </div>
+    </div>
+  </main>
+
+  <script src="./first.js"></script>
+</body>
+</html>
